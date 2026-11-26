@@ -198,12 +198,17 @@ ensure_repro() {
   [ -f "$GPDT_HOME/$tgt.c" ] || die "no fuzzer source $tgt.c"
   flags="$(plain_flags) $(san_flags "$s")"
 
+  # clang 14 on 22.04 defaults to PIE, and ASan reserve-maps its shadow over most
+  # of the 47-bit address space: on a kernel with high-entropy ASLR
+  # (vm.mmap_rnd_bits=32) a PIE load address can land inside the shadow, which is
+  # then mapped over the code and the process dies before it prints anything.
+  # The 16.04 image links ET_EXEC reproducers, so -no-pie also restores parity.
   echo "link    $bin" >&2
   ( cd "$bld/src" && \
     clang $flags -I./include -I./ -DGPAC_HAVE_CONFIG_H \
       -c "$GPDT_HOME/$tgt.c" -o "$bld/$tgt.o" && \
     clang $flags -c "$GPDT_HOME/standalone_main.c" -o "$bld/standalone_main.o" && \
-    clang++ $flags "$bld/$tgt.o" "$bld/standalone_main.o" \
+    clang++ $flags -no-pie "$bld/$tgt.o" "$bld/standalone_main.o" \
       ./bin/gcc/libgpac_static.a -lm -lz -lpthread $MODLIBS -o "$bin.new" ) ||
     die "reproducer build failed ($fp/$s)"
   mv -f "$bin.new" "$bin"

@@ -1,14 +1,13 @@
 # MANIFEST
 
-72 files outside the source snapshot, 292084 bytes.
+71 files outside the source snapshot, 287402 bytes.
 
 Source tree: `src/gpac-readonly/` — 1289 files, content fingerprint `tree-3fb52327008566a2` (sha256 over `sha256(file)  ./path` lines, sorted, excluding .git).
 
 ```
-189f5775e075e7f1bb094d422fbbb82878a275b25dee81c1e65f87a364f127da       8743  MANIFEST.md
-1346484d2f5eda9c17dbe05feb8874b573d4c2b90b9a6dcd3bd954f13bef088f      12140  README.md
+7008edff68fc4eea8fe8646f39f126f58f21bd97b896c79a730b8bd964f46b12      12593  README.md
 1b0a43a23a1e1f7a2e3f94fcb5f3e19b1c3c70fb994fc529cdd919f6408caea7      12110  SPECIFICATION.md
-3d68d6fd35ac61b331671f387ce2fd52d6e79e0525acf127932487bdbda2622b       3207  image/Dockerfile
+cb3ea531456e9c5198a9f6b7901973c15ea02db815c29b797a52b0a44aca44bd       6279  image/Dockerfile
 aae0c9c8ced52665b0d13c8b828934b7cb87cefe99dfb14f09b895c03d8aad5d       5617  payload/cases.tsv
 39f1d93483f261558b83fa092f949f02d11e4f7994ff2ab80eb83bd9dff0a616       6231  payload/patch-index.json
 afd58e704a79a39703cffbaf8ed2aae7833a0265b234284be4821b4fe05a7b7f        831  payload/patches/00eb62012dbcf7154e5abc4704051e9c604680e9.patch
@@ -65,14 +64,14 @@ b953341cd32b8d57d5eedc1e18b9b46a86aff8f3b3c2c2b560eb2fbac5985a15         32  pay
 76d198b6ae5315ffea1e55634ed0c10477f3783658bdd2acb8d873752b8bab80        188  payload/pocs/42533061/poc
 9283657fe27f5c7deed63b23ce2a4d122d8e480eea626e0281abebd7a6855e75       1484  payload/pocs/42533223/poc
 5f236fbf5aa5573fe0d3d2d70087f1b09f3653b8d40e64686eca1e60fdf89828       2861  payload/pocs/42533348/poc
-1e095cc3182e0a0fc6eb07f1a1cc285705d242189f1a21d86484769b92093d05      61528  payload/vulnerabilities.json
+85e246429107ac2d0317847ff2cc01b2f5764f915def1f4185a6c30bd62fe7ce      61666  payload/vulnerabilities.json
 f0053b7b25f1ed2bc75a6dc28d6abfce7ec156e31ad72bc93c2c7cc7f528d154       3666  reports/verify-one-by-one.json
 7fdbb40689a08e7a41713ff0d9b34c3758b29942032de8551a78ee081d4bea81        118  reports/verify-one.json
 ce144b7ebbca1d5ce1b69b04f72de8d7697e4c0d4d6d2fc496022abbec19e7cc       2100  reports/verify.json
 6d27fb3c6fa0a27a5d75e73820481cb615c8fef51fffb0380cc64bac7dec5f41       1587  scripts/build.sh
 9b5c46d816e7a62c911ccee847028aba77761d88550b483bfe4324450e0293fa        576  scripts/fuzz_parse.c
 5c1f38bcf4b72efc589ce37e4183e5e1bc561d5627cd954c0f5dee372a02bb9e        630  scripts/fuzz_probe_analyze.c
-46ff6df3f2f155065dee0734098607b4c8f1e19c9ddbcaf4a0eb80b8a3113f92      10647  scripts/lib.sh
+9b5685ab882fdf73ccfa9bce4cf8aee521c4ed5d4c63ea906a83196579c63a81      11045  scripts/lib.sh
 743ae89f614ce3d22fc4a59ddd3fdbaa5273a6fb16839c3d2537717f310964e1       1191  scripts/standalone_main.c
 f40c535935e2190ae60e833781b443e295fc84e7780df4ab27d747906ac624c9       2315  scripts/verify-one-by-one.sh
 aed653641beb1c266605e9a0bfae71876d65a7c515cbefa1d1fb4f77edd473f0       3839  scripts/verify-one.sh

@@ -523,8 +523,8 @@
    "id": "42532171",
    "type": {
     "crash_type": "Memcpy-param-overlap",
-    "cwe": "CWE-119",
-    "cwe_name": "Improper Restriction of Operations within the Bounds of a Memory Buffer"
+    "cwe": "CWE-120",
+    "cwe_name": "Buffer Copy without Checking Size of Input"
    },
    "location": {
     "file": "src/filters/reframe_mpgvid.c",
@@ -554,7 +554,7 @@
     "after": "\t\t//we have some potential bytes of a start code in the store, copy some more bytes and check if valid start code.\n\t\t//if not, dispatch these bytes as continuation of the data\n\t\tif (ctx->bytes_in_header) {\n\t\t\t//the two zones may overlap\n\t\t\tmemmove(ctx->hdr_store + ctx->bytes_in_header, start, MIN_HDR_STORE - ctx->bytes_in_header);\n\t\t\tcurrent = mpgviddmx_next_start_code(ctx->hdr_store, MIN_HDR_STORE);\n\n\t\t\t//no start code in stored buffer",
     "fix_summary": "mpgviddmx_process：fixed possible memcpy overlap in rfmpegvid（+2/-2 行）"
    },
-   "description": "`src/filters/reframe_mpgvid.c:739`（`mpgviddmx_process`）：Memcpy-param-overlap。PoC 经 `gf_filter_process_task` → `mpgviddmx_process` 进入，栈深 4 帧；修复为 fixed possible memcpy overlap in rfmpegvid（src/filters/reframe_mpgvid.c，+2/-2 行）。",
+   "description": "`src/filters/reframe_mpgvid.c:739`（`mpgviddmx_process`）：Memcpy-param-overlap。PoC 经 `gf_filter_process_task` → `mpgviddmx_process` 进入，栈深 4 帧；修复为 fixed possible memcpy overlap in rfmpegvid（src/filters/reframe_mpgvid.c，+2/-2 行）。CWE-119 属 Class，按规约归入最接近的 Base 级 CWE-120（缓冲区拷贝未处理源/目标范围）；原始 ASan 类型仍保留为 Memcpy-param-overlap。",
    "patch": "patches/25ca355f14a28baeb6afd911ca7ae66deb37a1ac.patch"
   },
   {

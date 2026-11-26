@@ -40,7 +40,6 @@ gpac-vul/
 目录执行（PowerShell 和 Bash 均可逐行运行）：
 
 ```bash
-docker pull n132/arvo:42474806-vul@sha256:95cd4fadae89976811235d6b70b4d750c42a380845f7df27dc644333fef05052
 docker build -f image/Dockerfile -t gpac-vul:b890f1c .
 docker run -dit --name gpacvul gpac-vul:b890f1c
 docker exec gpacvul build.sh
@@ -82,15 +81,21 @@ docker load -i gpac-vul.tar
 
 ## 3. Dockerfile 做什么
 
-- 基础镜像 `n132/arvo@sha256:95cd4fad…`：OSS-Fuzz builder，clang 5.0.0 + zlib 头文件。
+- 基础镜像 `ubuntu:22.04`：glibc 2.35、clang 14，安装 `build-essential`、`clang`、
+  `lld`、`zlib1g-dev`、`pkg-config`、`make` 和 `patch`。
 - 把随包 `src/gpac-readonly` 装到 `/src/gpac`，脚本装到 `/opt/gpdt`，payload 装到
-  `/payload`，并清空 `$BASE/out`、`$BASE/work` 与基础镜像自带的 fuzzing 工具。
+  `/payload`，reports 装到 `/opt/gpdt/reports`。
+- 设置 `CC/CXX/CCC=clang`；否则 gpac 的 configure 会用 gcc 探测并拒绝
+  `-gline-tables-only`，报出误导性的 "zlib not found"。
 - 构建期自检：基线快照指纹 `tree-3fb52327008566a2`、27 个 PoC、27 个补丁、`cases.tsv`
   27 行、每个补丁的 hunk 上下文都在树里。
-- 构建期跑一次 `verify.sh --report /reports`：27 条必须全 CRASH，否则镜像构建失败。
-  这一次运行同时把两个插桩后的基线复现器预热进 `/out`，并把 `/work` 清空。
+- 构建期跑一次 `verify.sh --report /reports`：27 条必须全 CRASH；再用同一批
+  `/out` 复现器逐条要求真实 CRASH 判定，避免 configure/启动失败被误计为崩溃。之后
+  清空 `/work`。
+- `scripts/lib.sh` 用 `-no-pie` 链接复现器，使 22.04 的 clang 14 也产出 `ET_EXEC`，
+  不受宿主 `vm.mmap_rnd_bits` 影响。
 
-镜像最终 17.6 GB：其中包含两次完整 gpac 插桩构建的中间层。
+镜像最终约 1.12 GB。
 
 ## 4. scripts/ 的分工
 
@@ -178,17 +183,17 @@ headless 配置构建：
 
 ### 7.1 按 CWE 类型
 
-每个案例按元数据中的主 CWE 计一次；占比以 27 个案例为分母，四舍五入至一位小数。
+每个案例按元数据中的主 CWE 计一次；占比以 27 个案例为分母，四舍五入至一位小数（各项因舍入合计 99.9%）。层级取自 MITRE CWE 词条的 `Abstraction`，只出现 `Base` 和 `Variant`；CWE-120 是原 CWE-119（Class）按规约归入的最近 Base 词条，案例 42532171 的原始 ASan 类型仍为 Memcpy-param-overlap。
 
-| CWE | 类型 | 案例数 | 占比 |
-| --- | --- | --- | --- |
-| CWE-125 | Out-of-bounds Read | 11 | 40.7% |
-| CWE-129 | Improper Validation of Array Index | 6 | 22.2% |
-| CWE-121 | Stack-based Buffer Overflow | 6 | 22.2% |
-| CWE-787 | Out-of-bounds Write | 2 | 7.4% |
-| CWE-119 | Improper Restriction of Operations within the Bounds of a Memory Buffer | 1 | 3.7% |
-| CWE-416 | Use After Free | 1 | 3.7% |
-| 合计 | — | 27 | 100.0% |
+| CWE | 层级 | 类型 | 案例数 | 占比 |
+| --- | --- | --- | --- | --- |
+| CWE-125 | Base | Out-of-bounds Read | 11 | 40.7% |
+| CWE-129 | Variant | Improper Validation of Array Index | 6 | 22.2% |
+| CWE-121 | Variant | Stack-based Buffer Overflow | 6 | 22.2% |
+| CWE-787 | Base | Out-of-bounds Write | 2 | 7.4% |
+| CWE-120 | Base | Buffer Copy without Checking Size of Input | 1 | 3.7% |
+| CWE-416 | Variant | Use After Free | 1 | 3.7% |
+| 合计 | — | — | 27 | 100.0% |
 
 ### 7.2 按检测方式
 
