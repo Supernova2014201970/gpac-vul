@@ -25,10 +25,9 @@
             "line": 1003,
             "function": "ghi_dmx_init",
             "cwe": {
-              "base": "CWE-1286",
-              "base_name": "Improper Validation of Syntactic Correctness of Input",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-1286",
+              "name": "Improper Validation of Syntactic Correctness of Input",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1622",
@@ -42,10 +41,9 @@
           "line": 977,
           "function": "xml_sax_append_string",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1015",
@@ -116,10 +114,9 @@
             "line": 432,
             "function": "gf_url_to_fs_path",
             "cwe": {
-              "base": "CWE-125",
-              "base_name": "Out-of-bounds Read",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-125",
+              "name": "Out-of-bounds Read",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -133,10 +130,9 @@
           "line": 432,
           "function": "gf_url_to_fs_path",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -199,10 +195,9 @@
             "line": 936,
             "function": "gf_webvtt_parser_parse_internal",
             "cwe": {
-              "base": "CWE-170",
-              "base_name": "Improper Null Termination",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-170",
+              "name": "Improper Null Termination",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1040",
@@ -216,10 +211,9 @@
           "line": 1031,
           "function": "gf_webvtt_parser_parse_internal",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1040",
@@ -274,10 +268,9 @@
             "line": 11634,
             "function": "vvc_get_ctb_info_in_slice",
             "cwe": {
-              "base": "CWE-1285",
-              "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-              "variant": "CWE-129",
-              "variant_name": "Improper Validation of Array Index"
+              "id": "CWE-129",
+              "name": "Improper Validation of Array Index",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -290,10 +283,9 @@
             "line": 11775,
             "function": "vvc_parse_slice",
             "cwe": {
-              "base": "CWE-1285",
-              "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-              "variant": "CWE-129",
-              "variant_name": "Improper Validation of Array Index"
+              "id": "CWE-129",
+              "name": "Improper Validation of Array Index",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -307,10 +299,9 @@
           "line": 11635,
           "function": "vvc_get_ctb_info_in_slice",
           "cwe": {
-            "base": "CWE-1285",
-            "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-            "variant": "CWE-129",
-            "variant_name": "Improper Validation of Array Index"
+            "id": "CWE-129",
+            "name": "Improper Validation of Array Index",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -381,10 +372,9 @@
             "line": 103,
             "function": "gf_token_get_line",
             "cwe": {
-              "base": "CWE-193",
-              "base_name": "Off-by-one Error",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-193",
+              "name": "Off-by-one Error",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1297",
@@ -398,10 +388,9 @@
           "line": 105,
           "function": "gf_token_get_line",
           "cwe": {
-            "base": "CWE-787",
-            "base_name": "Out-of-bounds Write",
-            "variant": "CWE-121",
-            "variant_name": "Stack-based Buffer Overflow"
+            "id": "CWE-121",
+            "name": "Stack-based Buffer Overflow",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -460,10 +449,9 @@
             "line": 7083,
             "function": "hevc_parse_short_term_ref_pic_set",
             "cwe": {
-              "base": "CWE-1285",
-              "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-              "variant": "CWE-129",
-              "variant_name": "Improper Validation of Array Index"
+              "id": "CWE-129",
+              "name": "Improper Validation of Array Index",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -477,10 +465,9 @@
           "line": 7084,
           "function": "hevc_parse_short_term_ref_pic_set",
           "cwe": {
-            "base": "CWE-1285",
-            "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-            "variant": "CWE-129",
-            "variant_name": "Improper Validation of Array Index"
+            "id": "CWE-129",
+            "name": "Improper Validation of Array Index",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -547,10 +534,9 @@
             "line": 9702,
             "function": "gf_vorbis_parse_header",
             "cwe": {
-              "base": "CWE-1285",
-              "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-              "variant": "CWE-129",
-              "variant_name": "Improper Validation of Array Index"
+              "id": "CWE-129",
+              "name": "Improper Validation of Array Index",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -564,10 +550,9 @@
           "line": 366,
           "function": "oggpack_read",
           "cwe": {
-            "base": "CWE-1285",
-            "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-            "variant": "CWE-129",
-            "variant_name": "Improper Validation of Array Index"
+            "id": "CWE-129",
+            "name": "Improper Validation of Array Index",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -626,10 +611,9 @@
             "line": 1895,
             "function": "gf_sk_connect",
             "cwe": {
-              "base": "CWE-120",
-              "base_name": "Buffer Copy without Checking Size of Input",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-120",
+              "name": "Buffer Copy without Checking Size of Input",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1016",
@@ -642,10 +626,9 @@
             "line": 2191,
             "function": "gf_sk_bind",
             "cwe": {
-              "base": "CWE-120",
-              "base_name": "Buffer Copy without Checking Size of Input",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-120",
+              "name": "Buffer Copy without Checking Size of Input",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1016",
@@ -659,10 +642,9 @@
           "line": 1895,
           "function": "gf_sk_connect",
           "cwe": {
-            "base": "CWE-787",
-            "base_name": "Out-of-bounds Write",
-            "variant": "CWE-121",
-            "variant_name": "Stack-based Buffer Overflow"
+            "id": "CWE-121",
+            "name": "Stack-based Buffer Overflow",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1016",
@@ -733,10 +715,9 @@
             "line": 303,
             "function": "id3dmx_flush",
             "cwe": {
-              "base": "CWE-191",
-              "base_name": "Integer Underflow (Wrap or Wraparound)",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-191",
+              "name": "Integer Underflow (Wrap or Wraparound)",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1296",
@@ -750,10 +731,9 @@
           "line": 1019,
           "function": "gf_props_assign_value",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1015",
@@ -824,10 +804,9 @@
             "line": 739,
             "function": "mpgviddmx_process",
             "cwe": {
-              "base": "CWE-120",
-              "base_name": "Buffer Copy without Checking Size of Input",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-120",
+              "name": "Buffer Copy without Checking Size of Input",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1016",
@@ -841,10 +820,9 @@
           "line": 739,
           "function": "mpgviddmx_process",
           "cwe": {
-            "base": "CWE-120",
-            "base_name": "Buffer Copy without Checking Size of Input",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-120",
+            "name": "Buffer Copy without Checking Size of Input",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1016",
@@ -891,10 +869,9 @@
             "line": 75,
             "function": "RTSP_UnpackURL",
             "cwe": {
-              "base": "CWE-787",
-              "base_name": "Out-of-bounds Write",
-              "variant": "CWE-121",
-              "variant_name": "Stack-based Buffer Overflow"
+              "id": "CWE-121",
+              "name": "Stack-based Buffer Overflow",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -908,10 +885,9 @@
           "line": 76,
           "function": "RTSP_UnpackURL",
           "cwe": {
-            "base": "CWE-787",
-            "base_name": "Out-of-bounds Write",
-            "variant": "CWE-121",
-            "variant_name": "Stack-based Buffer Overflow"
+            "id": "CWE-121",
+            "name": "Stack-based Buffer Overflow",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -982,10 +958,9 @@
             "line": 621,
             "function": "gf_sdp_info_parse",
             "cwe": {
-              "base": "CWE-1285",
-              "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-              "variant": "CWE-129",
-              "variant_name": "Improper Validation of Array Index"
+              "id": "CWE-129",
+              "name": "Improper Validation of Array Index",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -998,10 +973,9 @@
             "line": 696,
             "function": "gf_sdp_info_parse",
             "cwe": {
-              "base": "CWE-1285",
-              "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-              "variant": "CWE-129",
-              "variant_name": "Improper Validation of Array Index"
+              "id": "CWE-129",
+              "name": "Improper Validation of Array Index",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -1015,10 +989,9 @@
           "line": 619,
           "function": "gf_sdp_info_parse",
           "cwe": {
-            "base": "CWE-1285",
-            "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-            "variant": "CWE-129",
-            "variant_name": "Improper Validation of Array Index"
+            "id": "CWE-129",
+            "name": "Improper Validation of Array Index",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -1073,10 +1046,9 @@
             "line": 631,
             "function": "parse_attributes",
             "cwe": {
-              "base": "CWE-131",
-              "base_name": "Incorrect Calculation of Buffer Size",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-131",
+              "name": "Incorrect Calculation of Buffer Size",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1003",
@@ -1090,10 +1062,9 @@
           "line": 1255,
           "function": "gf_m3u8_parse_sub_playlist",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -1156,10 +1127,9 @@
             "line": 642,
             "function": "mp3_dmx_process",
             "cwe": {
-              "base": "CWE-125",
-              "base_name": "Out-of-bounds Read",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-125",
+              "name": "Out-of-bounds Read",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -1173,10 +1143,9 @@
           "line": 645,
           "function": "mp3_dmx_process",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -1223,10 +1192,9 @@
             "line": 429,
             "function": "oggdmx_check_dur",
             "cwe": {
-              "base": "CWE-825",
-              "base_name": "Expired Pointer Dereference",
-              "variant": "CWE-416",
-              "variant_name": "Use After Free"
+              "id": "CWE-416",
+              "name": "Use After Free",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1026",
@@ -1240,10 +1208,9 @@
           "line": 132,
           "function": "oggdmx_get_stream_info",
           "cwe": {
-            "base": "CWE-825",
-            "base_name": "Expired Pointer Dereference",
-            "variant": "CWE-416",
-            "variant_name": "Use After Free"
+            "id": "CWE-416",
+            "name": "Use After Free",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1026",
@@ -1298,10 +1265,9 @@
             "line": 7130,
             "function": "hevc_pred_weight_table",
             "cwe": {
-              "base": "CWE-1285",
-              "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-              "variant": "CWE-129",
-              "variant_name": "Improper Validation of Array Index"
+              "id": "CWE-129",
+              "name": "Improper Validation of Array Index",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -1314,10 +1280,9 @@
             "line": 7164,
             "function": "hevc_pred_weight_table",
             "cwe": {
-              "base": "CWE-1285",
-              "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-              "variant": "CWE-129",
-              "variant_name": "Improper Validation of Array Index"
+              "id": "CWE-129",
+              "name": "Improper Validation of Array Index",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -1331,10 +1296,9 @@
           "line": 7138,
           "function": "hevc_pred_weight_table",
           "cwe": {
-            "base": "CWE-1285",
-            "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-            "variant": "CWE-129",
-            "variant_name": "Improper Validation of Array Index"
+            "id": "CWE-129",
+            "name": "Improper Validation of Array Index",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -1401,10 +1365,9 @@
             "line": 340,
             "function": "gf_text_get_utf8_line",
             "cwe": {
-              "base": "CWE-125",
-              "base_name": "Out-of-bounds Read",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-125",
+              "name": "Out-of-bounds Read",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -1417,10 +1380,9 @@
             "line": 351,
             "function": "gf_text_get_utf8_line",
             "cwe": {
-              "base": "CWE-125",
-              "base_name": "Out-of-bounds Read",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-125",
+              "name": "Out-of-bounds Read",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -1434,10 +1396,9 @@
           "line": 371,
           "function": "gf_text_get_utf8_line",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -1500,10 +1461,9 @@
             "line": 1049,
             "function": "filter_solve_prop_template",
             "cwe": {
-              "base": "CWE-120",
-              "base_name": "Buffer Copy without Checking Size of Input",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-120",
+              "name": "Buffer Copy without Checking Size of Input",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1016",
@@ -1517,10 +1477,9 @@
           "line": 1049,
           "function": "filter_solve_prop_template",
           "cwe": {
-            "base": "CWE-787",
-            "base_name": "Out-of-bounds Write",
-            "variant": "CWE-121",
-            "variant_name": "Stack-based Buffer Overflow"
+            "id": "CWE-121",
+            "name": "Stack-based Buffer Overflow",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1016",
@@ -1591,10 +1550,9 @@
             "line": 720,
             "function": "parse_attributes",
             "cwe": {
-              "base": "CWE-125",
-              "base_name": "Out-of-bounds Read",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-125",
+              "name": "Out-of-bounds Read",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1029",
@@ -1608,10 +1566,9 @@
           "line": 722,
           "function": "parse_attributes",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1029",
@@ -1678,10 +1635,9 @@
             "line": 428,
             "function": "mpgviddmx_check_pid",
             "cwe": {
-              "base": "CWE-125",
-              "base_name": "Out-of-bounds Read",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-125",
+              "name": "Out-of-bounds Read",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1029",
@@ -1695,10 +1651,9 @@
           "line": 428,
           "function": "mpgviddmx_check_pid",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1029",
@@ -1749,10 +1704,9 @@
             "line": 635,
             "function": "gf_sdp_info_parse",
             "cwe": {
-              "base": "CWE-1285",
-              "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-              "variant": "CWE-129",
-              "variant_name": "Improper Validation of Array Index"
+              "id": "CWE-129",
+              "name": "Improper Validation of Array Index",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -1766,10 +1720,9 @@
           "line": 631,
           "function": "gf_sdp_info_parse",
           "cwe": {
-            "base": "CWE-1285",
-            "base_name": "Improper Validation of Specified Index, Position, or Offset in Input",
-            "variant": "CWE-129",
-            "variant_name": "Improper Validation of Array Index"
+            "id": "CWE-129",
+            "name": "Improper Validation of Array Index",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -1824,10 +1777,9 @@
             "line": 115,
             "function": "RTSP_UnpackURL",
             "cwe": {
-              "base": "CWE-787",
-              "base_name": "Out-of-bounds Write",
-              "variant": "CWE-121",
-              "variant_name": "Stack-based Buffer Overflow"
+              "id": "CWE-121",
+              "name": "Stack-based Buffer Overflow",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -1841,10 +1793,9 @@
           "line": 120,
           "function": "RTSP_UnpackURL",
           "cwe": {
-            "base": "CWE-787",
-            "base_name": "Out-of-bounds Write",
-            "variant": "CWE-121",
-            "variant_name": "Stack-based Buffer Overflow"
+            "id": "CWE-121",
+            "name": "Stack-based Buffer Overflow",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -1915,10 +1866,9 @@
             "line": 312,
             "function": "img_process",
             "cwe": {
-              "base": "CWE-190",
-              "base_name": "Integer Overflow or Wraparound",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-190",
+              "name": "Integer Overflow or Wraparound",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1296",
@@ -1932,10 +1882,9 @@
           "line": 349,
           "function": "img_process",
           "cwe": {
-            "base": "CWE-787",
-            "base_name": "Out-of-bounds Write",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-787",
+            "name": "Out-of-bounds Write",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1028",
@@ -1982,10 +1931,9 @@
             "line": 9881,
             "function": "gf_opus_parse_packet_header",
             "cwe": {
-              "base": "CWE-125",
-              "base_name": "Out-of-bounds Read",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-125",
+              "name": "Out-of-bounds Read",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1015",
@@ -1999,10 +1947,9 @@
           "line": 9881,
           "function": "gf_opus_parse_packet_header",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1015",
@@ -2061,10 +2008,9 @@
             "line": 2467,
             "function": "gf_m2ts_get_adaptation_field",
             "cwe": {
-              "base": "CWE-787",
-              "base_name": "Out-of-bounds Write",
-              "variant": "CWE-121",
-              "variant_name": "Stack-based Buffer Overflow"
+              "id": "CWE-121",
+              "name": "Stack-based Buffer Overflow",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1029",
@@ -2078,10 +2024,9 @@
           "line": 2475,
           "function": "gf_m2ts_get_adaptation_field",
           "cwe": {
-            "base": "CWE-787",
-            "base_name": "Out-of-bounds Write",
-            "variant": "CWE-121",
-            "variant_name": "Stack-based Buffer Overflow"
+            "id": "CWE-121",
+            "name": "Stack-based Buffer Overflow",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1029",
@@ -2152,10 +2097,9 @@
             "line": 3223,
             "function": "inspect_dump_packet",
             "cwe": {
-              "base": "CWE-125",
-              "base_name": "Out-of-bounds Read",
-              "variant": null,
-              "variant_name": null
+              "id": "CWE-125",
+              "name": "Out-of-bounds Read",
+              "type": "base"
             },
             "cwd": {
               "id": "CWD-1029",
@@ -2169,10 +2113,9 @@
           "line": 201,
           "function": "inspect_get_nal_size",
           "cwe": {
-            "base": "CWE-125",
-            "base_name": "Out-of-bounds Read",
-            "variant": null,
-            "variant_name": null
+            "id": "CWE-125",
+            "name": "Out-of-bounds Read",
+            "type": "base"
           },
           "cwd": {
             "id": "CWD-1029",
@@ -2227,10 +2170,9 @@
             "line": 297,
             "function": "gf_gz_decompress_payload_ex",
             "cwe": {
-              "base": "CWE-787",
-              "base_name": "Out-of-bounds Write",
-              "variant": "CWE-122",
-              "variant_name": "Heap-based Buffer Overflow"
+              "id": "CWE-122",
+              "name": "Heap-based Buffer Overflow",
+              "type": "variant"
             },
             "cwd": {
               "id": "CWD-1028",
@@ -2244,10 +2186,9 @@
           "line": 300,
           "function": "gf_gz_decompress_payload_ex",
           "cwe": {
-            "base": "CWE-787",
-            "base_name": "Out-of-bounds Write",
-            "variant": "CWE-122",
-            "variant_name": "Heap-based Buffer Overflow"
+            "id": "CWE-122",
+            "name": "Heap-based Buffer Overflow",
+            "type": "variant"
           },
           "cwd": {
             "id": "CWD-1028",
