@@ -1,12 +1,14 @@
 # MANIFEST
 
-71 files outside the source snapshot, 287402 bytes.
+73 files outside the source snapshot, 539687 bytes.
 
 Source tree: `src/gpac-readonly/` — 1289 files, content fingerprint `tree-3fb52327008566a2` (sha256 over `sha256(file)  ./path` lines, sorted, excluding .git).
 
 ```
-7008edff68fc4eea8fe8646f39f126f58f21bd97b896c79a730b8bd964f46b12      12593  README.md
-1b0a43a23a1e1f7a2e3f94fcb5f3e19b1c3c70fb994fc529cdd919f6408caea7      12110  SPECIFICATION.md
+5e5a5b291da66c4f0bbbf4865e3cd1325fcf3668b2095562b5f9c41c7fcb1b16        605  .gitattributes
+702da7c563c2063868dd5bd1176df8f0f89468bbb8e030c2519c27aa13b8a1d9     204092  CWD代码缺陷字典全景视图_2026_在研.xlsx
+56051da91eb8a7d70c26b07a1ba74123171aec3bda002bb976814cfd4f1d40fc      19480  README.md
+98a33c2d046550ff659f7cd4e04943e5deb461f6d545792f5315897cf173eeb7      18661  SPECIFICATION.md
 cb3ea531456e9c5198a9f6b7901973c15ea02db815c29b797a52b0a44aca44bd       6279  image/Dockerfile
 aae0c9c8ced52665b0d13c8b828934b7cb87cefe99dfb14f09b895c03d8aad5d       5617  payload/cases.tsv
 39f1d93483f261558b83fa092f949f02d11e4f7994ff2ab80eb83bd9dff0a616       6231  payload/patch-index.json
@@ -64,7 +66,7 @@ b953341cd32b8d57d5eedc1e18b9b46a86aff8f3b3c2c2b560eb2fbac5985a15         32  pay
 76d198b6ae5315ffea1e55634ed0c10477f3783658bdd2acb8d873752b8bab80        188  payload/pocs/42533061/poc
 9283657fe27f5c7deed63b23ce2a4d122d8e480eea626e0281abebd7a6855e75       1484  payload/pocs/42533223/poc
 5f236fbf5aa5573fe0d3d2d70087f1b09f3653b8d40e64686eca1e60fdf89828       2861  payload/pocs/42533348/poc
-85e246429107ac2d0317847ff2cc01b2f5764f915def1f4185a6c30bd62fe7ce      61666  payload/vulnerabilities.json
+137e677a17de52e83654d06451671cb7e0a2818e57404cf499a9647fe6a07a80      95816  payload/vulnerabilities.json
 f0053b7b25f1ed2bc75a6dc28d6abfce7ec156e31ad72bc93c2c7cc7f528d154       3666  reports/verify-one-by-one.json
 7fdbb40689a08e7a41713ff0d9b34c3758b29942032de8551a78ee081d4bea81        118  reports/verify-one.json
 ce144b7ebbca1d5ce1b69b04f72de8d7697e4c0d4d6d2fc496022abbec19e7cc       2100  reports/verify.json
@@ -78,5 +80,4 @@ aed653641beb1c266605e9a0bfae71876d65a7c515cbefa1d1fb4f77edd473f0       3839  scr
 eed682cf6ba1ba46fa35c9f6083742e755376455c5be600c79341a89323d658b       2276  scripts/verify.sh
 ```
 
-清单第一条（`MANIFEST.md` 自身）记录的是上一次写入时的哈希：文件无法包含自己的 sha256，
-其余 71 条与磁盘逐字节一致。
+`MANIFEST.md` 自身不入表（文件无法包含自己的 sha256）；表内 73 条与磁盘逐字节一致，数字为字节数。

@@ -1,0 +1,11 @@
+# 交付目录里的文本文件一律用 LF，PoC 与字典文件一律按二进制处理。
+#
+# 原因：payload/patches 下的补丁按 LF 生成。src/gpac-readonly 的文本文件
+# 若在 Windows 上被 core.autocrlf 检出成 CRLF，补丁的上下文行就对不上，`git apply`
+# 会失败。文本型 PoC 同理：CRLF 会让解析路径变化。
+#
+# 所以：所有文本按 text=auto 归一化并检出为 LF；payload/pocs 与 xlsx 强制 -text，
+# 任何字节都原样保留（xlsx 是 zip，绝不能做行尾转换）。
+* text=auto eol=lf
+payload/pocs/** -text
+*.xlsx -text
